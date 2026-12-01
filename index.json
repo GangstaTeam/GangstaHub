@@ -80,15 +80,15 @@
       "file": "GangstaHub.asi",
       "name": "GangstaHub",
       "author": "GangstaTeam",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "category": "Tools",
       "description": "In-game mod manager: install, update, sort and switch mods and plugins from the pause menu",
       "homepage": "https://github.com/GangstaTeam/GangstaHub",
       "image": "https://raw.githubusercontent.com/GangstaTeam/GangstaHub/main/Files/catalog/gangstahub.png",
       "game": "1.00.2",
       "url": "https://github.com/GangstaTeam/GangstaHub/releases/latest/download/GangstaHub.zip",
-      "sha256": "37c1c901435cbeff24a49c8f214ca0dc86d02a1a9c358073b91ce666f625ff24",
-      "size": 445014,
+      "sha256": "8d01bf0e83be05f4ef785c179733293fabb614d38b372a93b7105848fcdc9576",
+      "size": 443593,
       "requires": {},
       "conflicts": []
     }
