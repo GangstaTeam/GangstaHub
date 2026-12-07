@@ -75,6 +75,24 @@
       "conflicts": []
     },
     {
+      "id": "gangstagraphics",
+      "type": "plugin",
+      "file": "GangstaGraphics.asi",
+      "name": "Gangsta Graphics",
+      "author": "GangstaTeam",
+      "version": "1.0.0",
+      "category": "Visual",
+      "description": "Direct3D 11 renderer: real sun shadows, ambient occlusion, sky light, relief, bloom, colour grade and sharper textures",
+      "homepage": "https://github.com/GangstaTeam/GangstaGraphics",
+      "image": "https://raw.githubusercontent.com/GangstaTeam/GangstaHub/main/Files/catalog/gangstagraphics.png",
+      "game": "1.00.2",
+      "url": "https://github.com/GangstaTeam/GangstaGraphics/releases/latest/download/GangstaGraphics.asi",
+      "sha256": "",
+      "size": 0,
+      "requires": {},
+      "conflicts": []
+    },
+    {
       "id": "gangstahub",
       "type": "plugin",
       "file": "GangstaHub.asi",
