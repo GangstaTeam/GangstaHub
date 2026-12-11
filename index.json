@@ -93,6 +93,24 @@
       "conflicts": []
     },
     {
+      "id": "gangstaphysics",
+      "type": "plugin",
+      "file": "GangstaPhysics.asi",
+      "name": "Gangsta Physics",
+      "author": "GangstaTeam",
+      "version": "1.0.0",
+      "category": "Gameplay",
+      "description": "Jolt physics: ragdolls with human joint limits when characters die or are run over, and a get-up from where the body lies",
+      "homepage": "https://github.com/GangstaTeam/GangstaPhysics",
+      "image": "https://raw.githubusercontent.com/GangstaTeam/GangstaHub/main/Files/catalog/gangstaphysics.png",
+      "game": "1.00.2",
+      "url": "https://github.com/GangstaTeam/GangstaPhysics/releases/latest/download/GangstaPhysics.asi",
+      "sha256": "",
+      "size": 0,
+      "requires": {},
+      "conflicts": []
+    },
+    {
       "id": "gangstahub",
       "type": "plugin",
       "file": "GangstaHub.asi",
